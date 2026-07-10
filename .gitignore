@@ -1,0 +1,16 @@
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.env
+venv/
+.venv/
+data/raw/
+data/processed/
+*.csv
+*.xlsx
+*.parquet
+*.jsonl
+models/
+*.gguf
+*.bin
+*.safetensors
